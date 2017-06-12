@@ -156,3 +156,18 @@
     }
 ]
 ```
+
+### Sponsors array
+
+```json
+[
+    {
+        "id": 1, 
+        "name": "Google", 
+        "logo-url": "/images/sponsors/Google_1.png", 
+        "level": "1", 
+        "type": "Diamond", 
+        "url": "https://developers.google.com/open-source/", 
+        "description": ""
+    }
+]
