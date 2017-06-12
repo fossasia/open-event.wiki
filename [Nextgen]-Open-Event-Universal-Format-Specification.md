@@ -123,3 +123,35 @@
         "state": "accepted"
     }
 ]
+```
+
+### Speakers array
+
+```json
+[
+    {
+        "id": 2, 
+        "name": "Mario Behling", 
+        "email": "mario_behling@fossasia.org", 
+        "mobile": null, 
+        "photo": "/images/speakers/MarioBehling_2.jpg", 
+        "organisation": "OpenTech Society", 
+        "position": null, 
+        "country": "Germany", 
+        "short-biography": "", 
+        "long-biography": "Mario Behling is a German born technologist with more than a decade of experience in software development and start ups. He helped to get the lubuntu community started, and as the founder of FOSSASIA and the OpenTechSummit, he works closely with International partners to develop open ICT solutions for social change in countries such as Afghanistan, Vietnam and Cambodia. Mario presently works on the big data startup loklak from his Berlin base. He also continues to cooperate with organizations like the UNESCO, Mozilla and Intel.", 
+        "website": "http://mbm.ninja", 
+        "twitter": "http://twitter.com/mariobehling", 
+        "facebook": null, 
+        "github": "http://github.com/mariobehling", 
+        "linkedin": "https://www.linkedin.com/in/mariobehling", 
+        "featured": false, 
+        "sessions": [
+            {
+                "id": 2, 
+                "title": "The story of FOSSASIA 2016, The Internet of Things and Me"
+            }
+        ]
+    }
+]
+```
