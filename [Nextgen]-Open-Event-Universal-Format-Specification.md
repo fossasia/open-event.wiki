@@ -81,3 +81,45 @@
     }
 ]
 ```
+
+### Sessions Array
+
+```json
+[
+    {
+        "id": 1, 
+        "title": "Grand Opening", 
+        "subtitle": null, 
+        "short-abstract": "Short Abstract for the event", 
+        "long-abstract": "Welcome to the 8th year of FOSSASIA. A friendly community of Open Technologists meets at the Science Centre Singapore.", 
+        "starts-at": "2016-03-18T09:30:00+05:30", 
+        "ends-at": "2016-03-18T10:00:00+05:30", 
+        "session-type": {
+            "id": 1, 
+            "length": 0.3, 
+            "name": "Welcome"
+        }, 
+        "track": {
+            "id": 1, 
+            "name": "OpenTech and IoT"
+        }, 
+        "comments": "", 
+        "language": null, 
+        "slides": null, 
+        "audio": null, 
+        "video": null, 
+        "microlocation": {
+            "id": 1, 
+            "name": "Dalton Hall"
+        }, 
+        "signup-url": null, 
+        "speakers": [
+            {
+                "id": 1, 
+                "name": "Hong Phuc Dang", 
+                "organisation": "FOSSASIA"
+            }
+        ], 
+        "state": "accepted"
+    }
+]
