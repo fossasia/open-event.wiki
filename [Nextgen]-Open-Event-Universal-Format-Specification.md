@@ -241,7 +241,7 @@
       "require": false,
       "include": true
     },
-    "short_biography": {
+    "short-biography": {
       "require": false,
       "include": true
     },
@@ -269,7 +269,7 @@
       "require": true,
       "include": true
     },
-    "long_biography": {
+    "long-biography": {
       "require": false,
       "include": false
     },
