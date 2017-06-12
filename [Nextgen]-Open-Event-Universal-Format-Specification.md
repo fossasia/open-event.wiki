@@ -171,3 +171,136 @@
         "description": ""
     }
 ]
+```
+
+### Session types array
+
+```json
+[
+    {
+        "id": 1, 
+        "name": "Welcome", 
+        "length": "00:30"
+    }
+]
+```
+
+### Form object
+
+```json
+{
+  "id": 1,
+  "session-form": {
+    "short-abstract": {
+      "require": false,
+      "include": true
+    },
+    "subtitle": {
+      "require": false,
+      "include": false
+    },
+    "session-type": {
+      "require": false,
+      "include": false
+    },
+    "track": {
+      "require": false,
+      "include": false
+    },
+    "slides": {
+      "require": false,
+      "include": true
+    },
+    "video": {
+      "require": false,
+      "include": false
+    },
+    "long-abstract": {
+      "require": false,
+      "include": false
+    },
+    "language": {
+      "require": false,
+      "include": false
+    },
+    "title": {
+      "require": true,
+      "include": true
+    },
+    "comments": {
+      "require": false,
+      "include": true
+    },
+    "audio": {
+      "require": false,
+      "include": false
+    }
+  },
+  "speaker-form": {
+    "website": {
+      "require": false,
+      "include": true
+    },
+    "short_biography": {
+      "require": false,
+      "include": true
+    },
+    "photo": {
+      "require": false,
+      "include": true
+    },
+    "twitter": {
+      "require": false,
+      "include": true
+    },
+    "linkedin": {
+      "require": false,
+      "include": false
+    },
+    "facebook": {
+      "require": false,
+      "include": false
+    },
+    "github": {
+      "require": false,
+      "include": false
+    },
+    "name": {
+      "require": true,
+      "include": true
+    },
+    "long_biography": {
+      "require": false,
+      "include": false
+    },
+    "mobile": {
+      "require": false,
+      "include": false
+    },
+    "country": {
+      "require": false,
+      "include": true
+    },
+    "organisation": {
+      "require": false,
+      "include": true
+    },
+    "position": {
+      "require": false,
+      "include": true
+    },
+    "email": {
+      "require": true,
+      "include": true
+    }
+  }
+}
+```
+
+### Meta object
+
+```json
+{
+    "root-url": "https://eventyay.com/"
+}
+```
