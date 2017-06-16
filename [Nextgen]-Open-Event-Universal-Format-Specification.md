@@ -301,6 +301,6 @@
 
 ```json
 {
-    "root-url": "https://eventyay.com/"
+    "root-url": "https://api.eventyay.com/"
 }
 ```
