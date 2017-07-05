@@ -105,9 +105,9 @@
         }, 
         "comments": null, 
         "language": null, 
-        "slides": null, 
-        "audio": null, 
-        "video": null, 
+        "slides-url": null, 
+        "audio-url": null, 
+        "video-url": null, 
         "microlocation": {
             "id": 1, 
             "name": "Dalton Hall"
