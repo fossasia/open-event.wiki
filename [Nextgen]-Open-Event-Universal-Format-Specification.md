@@ -35,7 +35,7 @@
         "logo": "https://i.creativecommons.org/l/by/4.0/80x15.png", 
         "year": 2016
     }, 
-    "call-for-papers": {
+    "speakers-call": {
         "announcement": "<p>Wanna speak at our prestigious event. Send us a proposal</p>", 
         "starts-at": "2016-03-16T20:30:00+05:00", 
         "privacy": "public", 
