@@ -56,7 +56,8 @@
     {
         "id": 1, 
         "name": "OpenTech and IoT", 
-        "color": "#3DC8C3", 
+        "color": "#3DC8C3",
+        "font-color": "#FFFFFF", 
         "sessions": [
             {
                 "id": 1, 
@@ -104,6 +105,7 @@
             "name": "OpenTech and IoT"
         }, 
         "comments": null, 
+        "level": null,
         "language": null, 
         "slides-url": null, 
         "audio-url": null, 
@@ -120,7 +122,11 @@
                 "organisation": "FOSSASIA"
             }
         ], 
-        "state": "accepted"
+        "state": "accepted",
+        "created-at": "2016-03-18T09:30:00+05:30",
+        "deleted-at": "2016-03-18T10:00:00+05:30",
+        "submitted-at": "",
+        "is-mail-sent": false
     }
 ]
 ```
